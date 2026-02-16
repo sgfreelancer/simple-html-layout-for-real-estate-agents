@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dream Homes Real Estate</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+
+        .hero {
+            background: url('https://via.placeholder.com/1200x400') no-repeat center;
+            background-size: cover;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .properties {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .property {
+            border: 1px solid #ccc;
+            padding: 15px;
+            width: 300px;
+        }
+
+        .property img {
+            width: 100%;
+        }
+
+        .about {
+            background: #f4f4f4;
+            padding: 20px;
+        }
+
+        .contact form {
+            display: flex;
+            flex-direction: column;
+            max-width: 400px;
+        }
+
+        .contact input, .contact textarea {
+            margin-bottom: 10px;
+            padding: 10px;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        button {
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #219150;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Dream Homes Real Estate</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Properties</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Find Your Dream Home</h2>
+    <p>Buy, Sell, or Rent Properties Easily</p>
+    <button>View Listings</button>
+</section>
+
+<section class="container">
+    <h2>Featured Properties</h2>
+    <div class="properties">
+
+        <div class="property">
+            <img src="https://via.placeholder.com/300x200">
+            <h3>Luxury Villa</h3>
+            <p>Location: Chennai</p>
+            <p>Price: ₹1,20,00,000</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="property">
+            <img src="https://via.placeholder.com/300x200">
+            <h3>Modern Apartment</h3>
+            <p>Location: Bangalore</p>
+            <p>Price: ₹75,00,000</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="property">
+            <img src="https://via.placeholder.com/300x200">
+            <h3>Family House</h3>
+            <p>Location: Mumbai</p>
+            <p>Price: ₹95,00,000</p>
+            <button>View Details</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="about">
+    <h2>About Us</h2>
+    <p>
+        We are professional real estate agents helping clients buy, sell, and rent properties.
+        Our mission is to make property transactions simple and transparent.
+    </p>
+</section>
+
+<section class="container contact">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Dream Homes Real Estate | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
